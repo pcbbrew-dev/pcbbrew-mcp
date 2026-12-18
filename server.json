@@ -3,7 +3,7 @@
   "name": "dev.pcbbrew/pcbbrew",
   "title": "PCBBrew",
   "description": "Design maker PCBs from chat: KiCad schematic, autorouted board, SPICE and firmware simulation, 3D.",
-  "version": "1.0.0",
+  "version": "1.2.0",
   "websiteUrl": "https://pcbbrew.dev/mcp/docs",
   "repository": {
     "url": "https://github.com/pcbbrew-dev/pcbbrew-mcp",
@@ -13,7 +13,9 @@
     {
       "src": "https://pcbbrew.dev/web/brand/icon-512.png",
       "mimeType": "image/png",
-      "sizes": ["512x512"]
+      "sizes": [
+        "512x512"
+      ]
     }
   ],
   "remotes": [
