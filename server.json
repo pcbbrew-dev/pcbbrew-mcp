@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "dev.pcbbrew/pcbbrew",
+  "title": "PCBBrew",
+  "description": "Design maker PCBs from chat: KiCad schematic, autorouted board, SPICE and firmware simulation, 3D.",
+  "version": "1.0.0",
+  "websiteUrl": "https://pcbbrew.dev/mcp/docs",
+  "repository": {
+    "url": "https://github.com/pcbbrew-dev/pcbbrew-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://pcbbrew.dev/web/brand/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://pcbbrew.dev/mcp/agent"
+    }
+  ]
+}
